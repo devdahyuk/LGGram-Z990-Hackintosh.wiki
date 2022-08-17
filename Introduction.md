@@ -29,4 +29,4 @@ Get EFI File from [here](https://github.com/devdahyuk/LGGram-Z990-Hackintosh/rel
 Stable Internet Connection<br>
 
 # Next Step
-Go to here
+Go to [here](https://github.com/devdahyuk/LGGram-Z990-Hackintosh/wiki/USB-Creation) to continue.
